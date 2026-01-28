@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsha Vardhan | Portfolio</title>
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><span>H</span>arsha<span></span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <p class="subtitle">Full Stack Developer</p>
+            <h1>Hi, I'm <span>Harsha</span></h1>
+            <h2>Vardhan From India</h2>
+
+            <div class="hero-icons">
+                <a href="https://github.com/harsha16009" target="_blank"><ion-icon name="logo-github"
+                        style="font-size: 1.5rem;"></ion-icon></a>
+                <a href="https://www.linkedin.com/in/allamsetti-harsha-vardhan/" target="_blank"><ion-icon
+                        name="logo-linkedin" style="font-size: 1.5rem;"></ion-icon></a>
+                <a href="mailto:allamsetti.harsha2004@gmail.com"><ion-icon name="mail-outline"
+                        style="font-size: 1.5rem;"></ion-icon></a>
+            </div>
+        </div>
+
+        <div class="hero-img-container">
+            <img src="harsha dp.jpg" alt="Harsha Vardhan">
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <h2 class="section-title">About <span>Me</span></h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p style="color: #ccc; margin-bottom: 2rem;">
+                    Passionate Computer Science student with a strong foundation in C++, Python, and Web Development.
+                    I love building scalable applications and solving complex algorithmic problems.
+                </p>
+
+                <h3>Education</h3>
+                <div class="timeline-item">
+                    <h4>B.Tech CSE</h4>
+                    <p style="color: #888;">Lovely Professional University | 2023 - Present</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>Intermediate</h4>
+                    <p style="color: #888;">Narayana Junior College | 2021 - 2023</p>
+                </div>
+            </div>
+
+            <div class="skills-container">
+                <span class="skill-tag">C++</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">React.js</span>
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">MySQL</span>
+                <span class="skill-tag">MongoDB</span>
+                <span class="skill-tag">AWS</span>
+                <span class="skill-tag">Docker</span>
+                <span class="skill-tag">Git</span>
+                <span class="skill-tag">Problem Solving</span>
+                <span class="skill-tag">Teamwork</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="section-title">My <span>Portfolio</span></h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-icon"><ion-icon name="library-outline"></ion-icon></div>
+                <h3>Library Tracker</h3>
+                <p>Digital library management system using Firebase with real-time tracking.</p>
+                <a href="https://github.com/harsha16009/Library-Tracker2" class="btn-link">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon"><ion-icon name="game-controller-outline"></ion-icon></div>
+                <h3>Game Guard AI</h3>
+                <p>Discord moderation bot utilizing NLP for toxicity detection.</p>
+                <a href="https://harsha16009.github.io/Game-ai/" class="btn-link">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon"><ion-icon name="search-outline"></ion-icon></div>
+                <h3>Giphy Search</h3>
+                <p>Interactive GIF search engine using Giphy API.</p>
+                <a href="https://harsha16009.github.io/giphy-search/" class="btn-link">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+        <div class="about-grid"> <!-- Reusing grid layout -->
+            <div>
+                <p style="font-size: 1.2rem; margin-bottom: 2rem;">Let's work together on your next project.</p>
+                <div style="margin-bottom: 1rem;"><ion-icon name="mail-outline"
+                        style="color:var(--primary-color); padding-right: 10px;"></ion-icon>
+                    allamsetti.harsha2004@gmail.com</div>
+                <div style="margin-bottom: 1rem;"><ion-icon name="call-outline"
+                        style="color:var(--primary-color); padding-right: 10px;"></ion-icon> +91-8179730596</div>
+                <div style="margin-bottom: 1rem;"><ion-icon name="location-outline"
+                        style="color:var(--primary-color); padding-right: 10px;"></ion-icon> Punjab, India</div>
+            </div>
+            <form class="contact-form">
+                <div class="form-group"><input type="text" placeholder="Your Name" required></div>
+                <div class="form-group"><input type="email" placeholder="Your Email" required></div>
+                <div class="form-group"><textarea rows="5" placeholder="Message" required></textarea></div>
+                <button type="submit" class="btn-submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="logo">Harsha<span>.</span></div>
+        <div class="socials">
+            <a href="#"><ion-icon name="logo-github"></ion-icon></a>
+            <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+            <a href="#"><ion-icon name="mail-outline"></ion-icon></a>
+        </div>
+        <p style="font-size: 0.9rem; color: #888;">&copy; 2026. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
